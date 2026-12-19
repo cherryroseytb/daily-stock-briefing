@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-18 10:02",
+  "date": "2026-12-19 09:56",
   "report_profile": {
-    "type": "theme",
-    "title": "모멘텀/테마 후보",
-    "description": "최근 뉴스와 시장 모멘텀이 붙은 주요 테마 안에서 후보를 선별합니다."
+    "type": "quality",
+    "title": "장기 퀄리티 후보",
+    "description": "3년 이상 보유 관점에서 사업 품질, 재무 안정성, 성장성을 기준으로 선별합니다."
   },
   "market_data": {
     "ASML": {
@@ -11,14 +11,14 @@
       "name": "ASML Holding N.V.",
       "display_name": "ASML Holding N.V.",
       "data_limited": false,
-      "price": 1394.03,
-      "high_24h": 1400.02,
-      "low_24h": 1376.8,
+      "price": 1436.14,
+      "high_24h": 1441.13,
+      "low_24h": 1383.57,
       "high_1m": 1443.72,
       "low_1m": 1235.1,
       "fiftyTwoWeekHigh": 1999.96,
-      "fiftyTwoWeekLow": 1035.15,
-      "dividendYield": 70.0,
+      "fiftyTwoWeekLow": 1042.56,
+      "dividendYield": 67.0,
       "dividendRate": 9.31,
       "exDividendDate": "1793059200",
       "charts": {
@@ -28,34 +28,34 @@
       },
       "news": [
         {
-          "title": "Micron Sinks 6% After Record Quarter as CEO Cites “Factors Impacting Our Demand Outlook”",
-          "summary": "Key TakeawaysMicron shares fell 6% after hours, even though its record fiscal first quarter beat estimates and it guided second-quarter revenue to $68 billion. CEO Sanjay Mehrotra pointed to factors weighing on demand that hit near-term NAND hardest, while DRAM stays very tight.",
+          "title": "Samsung Will Spend Up to $133 Billion on US Chip Plants. That’s Great News for Applied Materials and Lam Research",
+          "summary": "Key TakeawaysSamsung plans to spend up to $133 billion on chipmaking in Texas, roughly 3. 6x its earlier pledge of more than $37 billion.",
           "publisher": "Yahoo",
-          "published_at": "2026-12-18 07:49"
+          "published_at": "2026-12-19 07:20"
         },
         {
-          "title": "ASML Stocks Rise 4.61% as TSMC and Samsung Unveil New Texas Fabs",
-          "summary": "Two 2-nanometer projects worth more than $118 billion in combined commitments point to more demand for advanced lithography.",
+          "title": "Wells Fargo Names 8 Semiconductor “Top Picks” for 2027, Expects 42% Industry Growth",
+          "summary": "Wells Fargo analyst Joseph Quatrochi has named eight semiconductor stocks as its “Top Picks” for 2027. The list includes Advanced Micro Devices (AMD), Broadcom (AVGO), and ASML (ASML), along with five other stocks discussed below. Wells Fargo expects semiconductor industry revenue to grow about 42% in 2027 to $2.3 trillion. The firm forecasts memory growth of 49%, while the rest of the industry could expand 35%. Still, it expects industry growth to slow to 15% in 2028. Quatrochi, a 5-star analys",
           "publisher": "Yahoo",
-          "published_at": "2026-12-18 02:57"
+          "published_at": "2026-12-19 06:15"
         },
         {
-          "title": "Is ASML Holding (NasdaqGS:ASML) Undervalued Or Is Its Premium Already Priced In?",
-          "summary": "ASML Holding (NasdaqGS:ASML) continues to draw close attention after recent share price swings, with the stock up 4.5% over the past day but down over the past month and over the past three months. That intraday jump comes after a choppy few months for ASML Holding, with the 30 day share price return down 5.5% and the 90 day move down 18.4% even as the year to date share price return sits at 14.2% and the 1 year total shareholder return at 31.6%. This mix suggests short term momentum has...",
+          "title": "Lam Research Is Down 54% From Its June High. Wells Fargo Still Sees $215",
+          "summary": "Key TakeawaysWells Fargo cut its Lam Research price target to $215 from $355 on Dec. 17.",
           "publisher": "Yahoo",
-          "published_at": "2026-12-18 02:15"
+          "published_at": "2026-12-19 03:20"
         },
         {
-          "title": "ASML Holding N. V’s (ASML) Edge Lithography Monopoly Continues to Drive Growth",
-          "summary": "Sands Capital, an investment management company, released its “Global Growth Strategy” third-quarter 2026 investor letter. The letter can be downloaded here. Global Growth adopts a flexible approach to identifying promising growth companies worldwide. Global equities ended the quarter modestly higher despite macroeconomic pressures and AI-related uncertainties, with value outperforming growth. The portfolio returned -1.9% in […]",
+          "title": "Wells Fargo’s $2,200 Target Says ASML’s Selloff Went Too Far",
+          "summary": "Key TakeawaysWells Fargo cut its ASML price target to $2,200 from $2,400 but kept its Overweight rating, and the new target still points to 58% upside. ASML is 30% below its June high because a proposed U.",
           "publisher": "Yahoo",
-          "published_at": "2026-12-18 01:56"
+          "published_at": "2026-12-18 22:36"
         },
         {
-          "title": "New Supply Deals Run to “2031 and Beyond”, Says Micron’s CEO. Western Digital Is Hearing 2031 Too",
-          "summary": "Key TakeawaysMicron CEO Sanjay Mehrotra said on Dec. 1 that the company’s newest customer agreements run to 2031 and beyond, after many of its first 26 ran five years.",
+          "title": "Wells Fargo Cut Its Applied Materials Target to $380 From $500. It Still Sees 25% Upside",
+          "summary": "Key TakeawaysWells Fargo cut its Applied Materials price target to $380 from $500 and kept its Overweight rating, with the stock 58% below its June high. Wells Fargo points to limited visibility into 2028, yet analysts’ fiscal 2028 earnings estimates are higher than they were three months ago.",
           "publisher": "Yahoo",
-          "published_at": "2026-12-18 01:42"
+          "published_at": "2026-12-18 21:20"
         }
       ],
       "sec_filings_6m": [
@@ -119,6 +119,22 @@
             "reason": "unrecognized_form"
           }
         ]
+      },
+      "screening_score": 100,
+      "screening_details": {
+        "market_cap": 552854749184,
+        "cap_score": 15,
+        "roe_pct": 65.636003,
+        "roe_score": 20,
+        "operating_margin_pct": 38.551998,
+        "margin_score": 20,
+        "revenue_growth_pct": 55.2,
+        "earnings_growth_pct": 135.9,
+        "growth_score": 20,
+        "free_cashflow": 10374124544,
+        "cash_score": 15,
+        "price_position_52w": 0.40930645498224366,
+        "valuation_score": 10
       }
     },
     "OXLC": {
@@ -126,14 +142,14 @@
       "name": "Oxford Lane Capital Corp.",
       "display_name": "Oxford Lane Capital Corp.",
       "data_limited": false,
-      "price": 5.24,
-      "high_24h": 5.29,
-      "low_24h": 5.07,
-      "high_1m": 5.76,
-      "low_1m": 4.77,
+      "price": 5.06,
+      "high_24h": 5.23,
+      "low_24h": 4.88,
+      "high_1m": 5.55,
+      "low_1m": 4.6,
       "fiftyTwoWeekHigh": 15.29,
       "fiftyTwoWeekLow": 4.62,
-      "dividendYield": 2198.0,
+      "dividendYield": 2286.0,
       "dividendRate": 1.2,
       "exDividendDate": "1799971200",
       "charts": {
@@ -142,6 +158,12 @@
         "1y": "charts/OXLC_1y.png"
       },
       "news": [
+        {
+          "title": "2 Juicy 11% Yields I Want To Own, But Can't Trust Yet",
+          "summary": "Two high-yield investments offer ~11% yields, solid fundamentals, and discounted valuations, but specific risks could overturn each investment case.",
+          "publisher": "SeekingAlpha",
+          "published_at": "2026-12-18 18:15"
+        },
         {
           "title": "Half Your Retirement Income Is Already Gone",
           "summary": "Retirement income loses purchasing power: at 3% inflation, a fixed $47,000 income buys only about $26,000 worth after 20 years.",
@@ -217,14 +239,14 @@
       "name": "QUALCOMM Incorporated",
       "display_name": "QUALCOMM Incorporated",
       "data_limited": false,
-      "price": 168.14,
-      "high_24h": 168.48,
-      "low_24h": 161.25,
+      "price": 168.97,
+      "high_24h": 170.63,
+      "low_24h": 164.25,
       "high_1m": 180.46,
       "low_1m": 145.82,
       "fiftyTwoWeekHigh": 259.92,
       "fiftyTwoWeekLow": 121.99,
-      "dividendYield": 234.0,
+      "dividendYield": 219.0,
       "dividendRate": 3.68,
       "exDividendDate": "1796256000",
       "charts": {
@@ -234,37 +256,48 @@
       },
       "news": [
         {
-          "title": "Better Dividend Stock for Retirees: Qualcomm vs. Cummins",
-          "summary": "Key TakeawaysQualcomm yields 2. 2% and Cummins 2.",
+          "title": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market",
+          "summary": "Micron stock tumbles after fiscal first-quarter earnings spark some concerns that growth may be slowing and the demand in memory chips, fueled by AI, has peaked.",
           "publisher": "Yahoo",
-          "published_at": "2026-12-18 06:50"
+          "published_at": "2026-12-19 02:59"
         },
         {
-          "title": "Qualcomm Climbs 6% as Chip Rally Extends on Trump’s Reported Offer to Export More Chips to China",
-          "summary": "Key TakeawaysQualcomm shares rose 6% today as chip stocks extended a rally after China said President Trump told Xi Jinping the US was willing to export more chips. Qualcomm had no news of its own.",
+          "title": "BlackBerry Soars 12% on Record QNX Quarter as CEO Sees “Compounding Waves of Growth”",
+          "summary": "Key TakeawaysBlackBerry shares jumped 12% after fiscal third-quarter revenue rose 15% to $163. 7 million on a record QNX quarter.",
           "publisher": "Yahoo",
-          "published_at": "2026-12-18 02:44"
+          "published_at": "2026-12-19 01:27"
         },
         {
-          "title": "What Is Driving Qualcomm Stock?",
-          "summary": "Qualcomm (QCOM) stock rose 7.7% on Wednesday, December 16. The S&P 500 gained 1.2%. If you own the shares, that was a welcome day, but chip stocks rose across the board, and Qualcomm moved with them. What matters more for your money is whether its new AI chips can make up for the phone sales it is losing.",
+          "title": "Better Dividend Stock for Retirees: Qualcomm vs. Home Depot",
+          "summary": "Key TakeawaysHome Depot yields 2. 8% and Qualcomm 2.",
           "publisher": "Yahoo",
-          "published_at": "2026-12-17 22:19"
+          "published_at": "2026-12-19 01:21"
         },
         {
-          "title": "Qualcomm Is Caught Between Patent Cash and a Smartphone Slump. Buy, Sell, or Hold the Stock?",
-          "summary": "Car chips are booming and royalty checks keep arriving, yet phone sales are sliding and analysts keep slashing forecasts. Two forces are tugging at Qualcomm, and the margin numbers due in the coming quarters will show which one wins.",
+          "title": "Qualcomm Stock Slips as Company Reveals Fresh Layoffs Across Global Workforce",
+          "summary": "Qualcomm Confirms Job Cuts After Alphawave Acquisition, Reversing Earlier Workforce Outlook",
           "publisher": "Yahoo",
-          "published_at": "2026-12-17 22:04"
+          "published_at": "2026-12-19 00:30"
         },
         {
-          "title": "Chipmakers Pull Wall Street Off the Mat as Micron Lands an $8.5 Billion Apple Deal",
-          "summary": "Semiconductors led a broad rebound on Wall Street after Beijing hinted at chip cooperation with Washington and Micron secured an $8.5 billion Apple memory deal. Rising yields, softer data and higher oil kept the mood in check.",
-          "publisher": "ChartMill",
-          "published_at": "2026-12-17 18:27"
+          "title": "Micron, Sandisk, Nvidia, Palo Alto, Nike, Carnival, and More Stocks That Explain Today’s Market",
+          "summary": "Micron’s earnings reignite concerns on Wall Street that demand fueled by AI may have peaked.",
+          "publisher": "Yahoo",
+          "published_at": "2026-12-19 00:19"
         }
       ],
       "sec_filings_6m": [
+        {
+          "form_type": "",
+          "form_label": "기타 SEC 공시",
+          "importance": "noise",
+          "importance_score": 0,
+          "description": "",
+          "filed_at": "2026-12-18 16:36:38",
+          "source": "SEC/FMP",
+          "url": "https://www.sec.gov/Archives/edgar/data/804328/000195824426000820/xsl144X01/primary_doc.xml",
+          "fallback_reason": "importance_filter_empty"
+        },
         {
           "form_type": "",
           "form_label": "기타 SEC 공시",
@@ -285,17 +318,6 @@
           "filed_at": "2026-12-17 16:03:30",
           "source": "SEC/FMP",
           "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000146/xslF345X06/edgardoc.xml",
-          "fallback_reason": "importance_filter_empty"
-        },
-        {
-          "form_type": "",
-          "form_label": "기타 SEC 공시",
-          "importance": "noise",
-          "importance_score": 0,
-          "description": "",
-          "filed_at": "2026-12-16 17:43:39",
-          "source": "SEC/FMP",
-          "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000145/xslF345X06/edgardoc.xml",
           "fallback_reason": "importance_filter_empty"
         }
       ],
@@ -332,9 +354,9 @@
       "name": "Amazon.com, Inc.",
       "display_name": "Amazon.com, Inc.",
       "data_limited": false,
-      "price": 259.6,
-      "high_24h": 260.3,
-      "low_24h": 253.87,
+      "price": 264.71,
+      "high_24h": 266.7,
+      "low_24h": 258.89,
       "high_1m": 274.0,
       "low_1m": 235.96,
       "fiftyTwoWeekHigh": 287.2,
@@ -349,34 +371,34 @@
       },
       "news": [
         {
-          "title": "Amazon faces new NYC delivery curbs as lawmakers pass Mamdani-backed bill",
-          "summary": "Investing.com -- New York City lawmakers voted 41-8 on Thursday to pass the Delivery Protection Act, a Mayor Zohran Mamdani-backed measure that forces Amazon.com Inc (NASDAQ:AMZN) to relinquish operational control over thousands of contracted couriers. The legislation strikes directly at the e-commerce giant’s asset-light logistics model, potentially establishing a regulatory blueprint as similar proposals gain traction in other major U.S. cities.",
+          "title": "Where Will Constellation Energy Stock Be in 5 Years? These 3 Nuclear Deals Hold the Answer.",
+          "summary": "Constellation Energy has gotten caught up in the AI trade, but these AI deals haven't actually kicked in just yet.",
           "publisher": "Yahoo",
-          "published_at": "2026-12-18 08:28"
+          "published_at": "2026-12-19 08:05"
         },
         {
-          "title": "Amazon’s Mix of Enterprise, Frontier Models and Custom Chips Is “Underappreciated by the Market,” per Eric Sheridan. Time to Buy?",
-          "summary": "Key TakeawaysGoldman Sachs analyst Eric Sheridan said Amazon’s mix of enterprise cloud, frontier models and Trainium chips is underappreciated by the market. Amazon trades at 26x forward earnings, about half its five-year average, while analysts expect its normalized EPS to nearly double from 2025 to 2028.",
+          "title": "Hedge Funds’ 5 Favorite Stocks Right Now",
+          "summary": "Chris Hohn’s TCI Fund Management generated $18.9 billion in profits for investors in 2025, according to Institutional Investor, and The Wall Street Journal reported that made it the most profitable hedge-fund firm of the year. Hohn’s main fund rose 27.8%, and Hohn himself earned $4.9 billion, a new record for an individual on Institutional Investor‘s […]",
           "publisher": "Yahoo",
-          "published_at": "2026-12-18 08:13"
+          "published_at": "2026-12-19 07:37"
         },
         {
-          "title": "Return on Invested Capital “Moves to the Forefront” in 2027, per Eric Sheridan. Meta and Microsoft Have to Show It",
-          "summary": "Key TakeawaysGoldman Sachs’ Eric Sheridan expects investors to judge the hyperscalers on the returns from their AI spending in 2027. Microsoft looks better placed than Meta to pass that test, since its cash left after capex has held steady.",
+          "title": "SCHG vs QQQ vs VUG: Which Growth ETF Is the Better Buy for Investors in Their 30s?",
+          "summary": "One of these three growth ETFs posted the best returns in every window we tested, yet it may not be the smartest pick for a 30-year horizon. Fees, overlap, and a hidden concentration problem change the math.",
           "publisher": "Yahoo",
-          "published_at": "2026-12-18 08:02"
+          "published_at": "2026-12-19 07:33"
         },
         {
-          "title": "FTC, DOJ tighten antitrust oversight on reverse acquihire transactions",
-          "summary": "Investing.com -- The Federal Trade Commission and the U.S. Department of Justice issued a joint policy statement on Thursday requiring companies to submit certain \"reverse acquihire\" deals for mandatory federal antitrust review. The guidance closes a regulatory loophole that major technology firms, including Amazon.com Inc., Alphabet Inc.’s Google, Meta Platforms Inc., and Microsoft Corp., have increasingly utilized to absorb startup talent and artificial intelligence technology without triggeri",
+          "title": "“I’m Taking the Under” on $1.6 Trillion of AI Capex, Says Marathon’s CEO. Nvidia Has the Most to Lose",
+          "summary": "Key TakeawaysBruce Richards, head of CVC Marathon, said he doesn’t think capital markets can fund $1. 6 trillion to $1.",
           "publisher": "Yahoo",
-          "published_at": "2026-12-18 07:53"
+          "published_at": "2026-12-19 06:12"
         },
         {
-          "title": "Consumers can expect to pay more for slower deliveries after NYC passes controversial Amazon bill: study",
-          "summary": "Amazon warned the Delivery Protection Act will result in stiffer bills and slower deliveries as the company is forced to dismantle the contractor-based distribution network that currently employs 5,000 workers citywide.",
+          "title": "“Where Is the Money?” Meta and Microsoft Need More Cash to Fund the AI Buildout",
+          "summary": "Key TakeawaysRockefeller International chairman Ruchir Sharma says the AI boom has a “fundamental flaw”: the spending plans don’t say where the money comes from. Analysts expect Meta’s free cash flow to go from $43.",
           "publisher": "Yahoo",
-          "published_at": "2026-12-18 07:50"
+          "published_at": "2026-12-19 05:43"
         }
       ],
       "sec_filings_6m": [
@@ -447,14 +469,14 @@
       "name": "Microsoft Corporation",
       "display_name": "Microsoft Corporation",
       "data_limited": false,
-      "price": 439.51,
-      "high_24h": 441.96,
-      "low_24h": 431.2,
+      "price": 452.74,
+      "high_24h": 453.75,
+      "low_24h": 441.78,
       "high_1m": 526.49,
       "low_1m": 418.67,
       "fiftyTwoWeekHigh": 559.15,
       "fiftyTwoWeekLow": 349.2,
-      "dividendYield": 93.0,
+      "dividendYield": 89.0,
       "dividendRate": 3.92,
       "exDividendDate": "1802908800",
       "charts": {
@@ -464,34 +486,34 @@
       },
       "news": [
         {
-          "title": "OpenAI “Owes About $750 Billion” in Computing Contracts, per Kara Swisher. Oracle Holders Are First in Line",
-          "summary": "Key TakeawaysOpenAI missed nearly all of its November revenue targets, and Kara Swisher said it owes about $750 billion in computing contracts. Oracle’s reported $300 billion OpenAI deal is a little under half of its $638 billion backlog.",
+          "title": "Hedge Funds’ 5 Favorite Stocks Right Now",
+          "summary": "Chris Hohn’s TCI Fund Management generated $18.9 billion in profits for investors in 2025, according to Institutional Investor, and The Wall Street Journal reported that made it the most profitable hedge-fund firm of the year. Hohn’s main fund rose 27.8%, and Hohn himself earned $4.9 billion, a new record for an individual on Institutional Investor‘s […]",
           "publisher": "Yahoo",
-          "published_at": "2026-12-18 08:22"
+          "published_at": "2026-12-19 07:37"
         },
         {
-          "title": "Cerebras Systems (CBRS) Stock Fair Value Edges Lower As AI Multiple Resets Hit Targets",
-          "summary": "The Fair Value estimate for Cerebras Systems has shifted from US$210.18 to US$200.92, signaling a modest reset in how analysts are framing upside for the stock. Recent research blends confidence in Q3 delivery, new contracts and capacity plans with caution about sector wide multiple compression in AI, which is feeding into these revised targets. As you read on, you will see how this evolving narrative around Cerebras Systems is taking shape and what to watch to stay on top of it. Analyst...",
+          "title": "SCHG vs QQQ vs VUG: Which Growth ETF Is the Better Buy for Investors in Their 30s?",
+          "summary": "One of these three growth ETFs posted the best returns in every window we tested, yet it may not be the smartest pick for a 30-year horizon. Fees, overlap, and a hidden concentration problem change the math.",
           "publisher": "Yahoo",
-          "published_at": "2026-12-18 08:17"
+          "published_at": "2026-12-19 07:33"
         },
         {
-          "title": "Raydium executive says pairing meme coins with tokenized stocks brought Wall Street to traders without brokerage accounts",
-          "summary": "Ben Ungvari says fee-sharing meme coin pairs helped push tokenized stock wallets from 400,000 to 1.9 million.",
+          "title": "Stock Market Today, Dec. 18: Apple Rises on Micron Memory Chip Supply Agreement",
+          "summary": "Apple shares climbed as investors weighed how the memory supply deal could shape costs and margins, today, Dec. 18, 2026.",
           "publisher": "Yahoo",
-          "published_at": "2026-12-18 08:17"
+          "published_at": "2026-12-19 07:15"
         },
         {
-          "title": "Stock Market Today, Dec. 17: Apple Rises Amid Micron Deal as Tech Stocks Rebound",
-          "summary": "Today, Dec. 17, 2026, Apple edged higher as the broader tech rally pulled investors toward chip and AI names, with memory giant Micron's deal in view.",
+          "title": "B2B Enterprise and Industrial Wearables Market Forecast to Grow from $12.55 Billion (2025) to $44.14 Billion by 2035, Profiling Google, Microsoft, RealWear & 6 Other Key Players",
+          "summary": "AI-powered smart glasses, AR remote assistance and exoskeletons are moving from pilots to scaled deployments in manufacturing, logistics and field service, with North America the largest market.Dublin, Dec. 18, 2026 (GLOBE NEWSWIRE) -- \"B2B Enterprise and Industrial Wearables Market Size and Share - Growth Analysis Report and Forecast Trends (2026-2035)\" has been added to ResearchAndMarkets.com's offering. The global B2B enterprise and industrial wearables market reached USD 12.55 billion in 202",
           "publisher": "Yahoo",
-          "published_at": "2026-12-18 08:07"
+          "published_at": "2026-12-19 06:50"
         },
         {
-          "title": "Return on Invested Capital “Moves to the Forefront” in 2027, per Eric Sheridan. Meta and Microsoft Have to Show It",
-          "summary": "Key TakeawaysGoldman Sachs’ Eric Sheridan expects investors to judge the hyperscalers on the returns from their AI spending in 2027. Microsoft looks better placed than Meta to pass that test, since its cash left after capex has held steady.",
+          "title": "4K UHD AI-Powered Webcam Market Forecast to Grow from $1.08 Billion (2026) to $2.48 Billion by 2032, Profiling Logitech, Microsoft, Sony & 22 Other Key Players",
+          "summary": "Hybrid work, online education, telehealth and creator livestreaming are lifting demand for webcams with automatic framing, speaker tracking and low-light enhancement, alongside stronger privacy controls.Dublin, Dec. 18, 2026 (GLOBE NEWSWIRE) -- \"4K UHD AI-Powered Webcam Market - Global Forecast 2026-2032\" has been added to ResearchAndMarkets.com's offering. This market research report examines the rapidly evolving 4K UHD AI-powered webcam market across workplace collaboration, education, healthc",
           "publisher": "Yahoo",
-          "published_at": "2026-12-18 08:02"
+          "published_at": "2026-12-19 06:28"
         }
       ],
       "sec_filings_6m": [
@@ -555,6 +577,22 @@
             "reason": "unrecognized_form"
           }
         ]
+      },
+      "screening_score": 97,
+      "screening_details": {
+        "market_cap": 3357753737216,
+        "cap_score": 15,
+        "roe_pct": 34.221000000000004,
+        "roe_score": 20,
+        "operating_margin_pct": 47.104,
+        "margin_score": 20,
+        "revenue_growth_pct": 18.8,
+        "earnings_growth_pct": 32.300000000000004,
+        "growth_score": 20,
+        "free_cashflow": 2994125056,
+        "cash_score": 12,
+        "price_position_52w": 0.49035484639199806,
+        "valuation_score": 10
       }
     },
     "NVDA": {
@@ -562,14 +600,14 @@
       "name": "NVIDIA Corporation",
       "display_name": "NVIDIA Corporation",
       "data_limited": false,
-      "price": 137.95,
-      "high_24h": 138.46,
-      "low_24h": 131.57,
+      "price": 141.23,
+      "high_24h": 141.71,
+      "low_24h": 134.57,
       "high_1m": 171.23,
       "low_1m": 118.25,
       "fiftyTwoWeekHigh": 243.37,
       "fiftyTwoWeekLow": 118.25,
-      "dividendYield": 81.0,
+      "dividendYield": 73.0,
       "dividendRate": 1.0,
       "exDividendDate": "1796169600",
       "charts": {
@@ -579,34 +617,34 @@
       },
       "news": [
         {
-          "title": "Is Nvidia Stock a Bargain or a Falling Knife?",
-          "summary": "Nvidia's sell-off has pushed its valuation to remarkably low levels despite accelerating earnings growth.",
+          "title": "Is Solana Ahead in the Quantum Race? Its Co-Founder Just Shared a Timeline.",
+          "summary": "The cryptocurrency’s developers want to quantum-proof their network by next February.",
           "publisher": "Yahoo",
-          "published_at": "2026-12-18 08:20"
+          "published_at": "2026-12-19 07:55"
         },
         {
-          "title": "Apollo Stock And The AI Financing Wave What Comes Next",
-          "summary": "Apollo Global Management is reshaping its leadership and deal pipeline, with Scott Kleinman moving into a Vice Chair role focused on transformation and AI strategy, while the firm helps arrange multibillion dollar financing for Anthropic’s Nvidia chip purchases and other large AI and energy infrastructure transactions. The cluster of AI focused lending deals, cyber risk at Athene, and leadership moves around technology and transformation together highlight how Apollo’s core private credit...",
+          "title": "Forget Nvidia: SpaceX Has More to Lose From Anthropic’s Possible $17 Billion Chip Borrowing",
+          "summary": "Key TakeawaysAnthropic (ANT) is reportedly in talks to borrow $17 billion to purchase chips from Nvidia (NVDA). SpaceX (SPCX) has more to lose because Anthropic rents computing capacity from the company for $1.",
           "publisher": "Yahoo",
-          "published_at": "2026-12-18 08:19"
+          "published_at": "2026-12-19 07:48"
         },
         {
-          "title": "Nvidia Stock Rally Puts These 3 AI Chip Shares Back On The Radar",
-          "summary": "A violent snapback in tech and AI stocks, led by a near 4% jump in the Nasdaq and double digit gains in Nvidia after Anthropic’s reported plan to buy US$17b of its chips, has pulled semiconductor heavyweights back into the spotlight. That kind of broad risk-on mood can reward or punish stock pickers quickly. This article walks through 3 chip stocks from our screener most exposed to this latest AI-fuelled surge. The three stocks below are only a small sample, and the full screen surfaced...",
+          "title": "Hedge Funds’ 5 Favorite Stocks Right Now",
+          "summary": "Chris Hohn’s TCI Fund Management generated $18.9 billion in profits for investors in 2025, according to Institutional Investor, and The Wall Street Journal reported that made it the most profitable hedge-fund firm of the year. Hohn’s main fund rose 27.8%, and Hohn himself earned $4.9 billion, a new record for an individual on Institutional Investor‘s […]",
           "publisher": "Yahoo",
-          "published_at": "2026-12-18 08:17"
+          "published_at": "2026-12-19 07:37"
         },
         {
-          "title": "Raydium executive says pairing meme coins with tokenized stocks brought Wall Street to traders without brokerage accounts",
-          "summary": "Ben Ungvari says fee-sharing meme coin pairs helped push tokenized stock wallets from 400,000 to 1.9 million.",
+          "title": "SCHG vs QQQ vs VUG: Which Growth ETF Is the Better Buy for Investors in Their 30s?",
+          "summary": "One of these three growth ETFs posted the best returns in every window we tested, yet it may not be the smartest pick for a 30-year horizon. Fees, overlap, and a hidden concentration problem change the math.",
           "publisher": "Yahoo",
-          "published_at": "2026-12-18 08:17"
+          "published_at": "2026-12-19 07:33"
         },
         {
-          "title": "NVIDIA Executive Sees Robotics Training Budgets Rising as Much as 10-Fold in a Year",
-          "summary": "NVIDIA (NASDAQ:NVDA) sees near-term opportunities for artificial intelligence in autonomous vehicles, mobile robots and certain industrial tasks, but a general-purpose robot capable of handling a wide range of physical work remains a research challenge, an executive said. Deepu Talla, NVIDIA’s vice",
+          "title": "Stock Market Today, Dec. 18: Broadcom Stock Shrugs Off Elon Musk's SpaceX Denial and Micron's Earnings Sell-Off",
+          "summary": "Broadcom shares recovered from early selling pressure as strong AI chip demand and an ambitious $125 billion revenue outlook helped investors look past fresh concerns about the semiconductor industry.",
           "publisher": "Yahoo",
-          "published_at": "2026-12-18 08:14"
+          "published_at": "2026-12-19 07:23"
         }
       ],
       "sec_filings_6m": [
@@ -673,272 +711,19 @@
       },
       "screening_score": 100,
       "screening_details": {
-        "market_cap": 3306480205824,
-        "cap_score": 20,
-        "revenue_growth_pct": 103.2,
-        "growth_score": 25,
+        "market_cap": 3389279961088,
+        "cap_score": 15,
+        "roe_pct": 117.364,
+        "roe_score": 20,
         "operating_margin_pct": 66.082,
-        "margin_score": 15,
-        "price_position_52w": 0.1560102301790282,
-        "price_score": 20,
-        "debt_to_equity": 14.517,
-        "debt_score": 20
-      }
-    },
-    "AMAT": {
-      "symbol": "AMAT",
-      "name": "Applied Materials, Inc.",
-      "display_name": "Applied Materials, Inc.",
-      "data_limited": false,
-      "price": 326.57,
-      "high_24h": 327.51,
-      "low_24h": 317.82,
-      "high_1m": 367.63,
-      "low_1m": 289.47,
-      "fiftyTwoWeekHigh": 739.67,
-      "fiftyTwoWeekLow": 252.23,
-      "dividendYield": 70.0,
-      "dividendRate": 2.12,
-      "exDividendDate": "1803513600",
-      "charts": {
-        "24h": "charts/AMAT_24h.png",
-        "1m": "charts/AMAT_1m.png",
-        "1y": "charts/AMAT_1y.png"
-      },
-      "news": [
-        {
-          "title": "Applied Materials Soars 6%, Lam Research Up 7% as Chip Rally Extends on Easing China Trade Fears",
-          "summary": "Key TakeawaysApplied Materials shares rose 6% today, a second straight gain, as chip stocks climbed on signs that US-China tensions over chip trade are easing. Lam Research and Seagate rose in the same rally.",
-          "publisher": "Yahoo",
-          "published_at": "2026-12-18 04:16"
-        },
-        {
-          "title": "Applied Materials Stocks Rise 4.73% as U.S. Fab Wave Builds in Texas",
-          "summary": "New TSMC and Samsung projects arrive weeks after Applied guided to an $11.1 billion quarter.",
-          "publisher": "Yahoo",
-          "published_at": "2026-12-18 03:58"
-        },
-        {
-          "title": "Sandisk Went “From $30 to $300” and Is Now Down 67%. Time to Buy?",
-          "summary": "Key TakeawaysSandisk climbed from about $30 to a record $294. 30 in 2026, and even after rising 12% since Dec.",
-          "publisher": "Yahoo",
-          "published_at": "2026-12-18 01:19"
-        },
-        {
-          "title": "Why Is Applied Materials Stock Going Up?",
-          "summary": "Applied Materials (AMAT) stock rose 5.1% on Wednesday, December 16, 2026. The S&P 500 gained 1.2%. Applied moved with its whole group. AI stocks rebounded that day, and chip stocks rose after Beijing signaled that President Trump was open to more chip exports to China. All 16 other chip-equipment and materials companies with a market value of $2 billion or more also rose. The earnings calendar and S&P index releases from December 13 to 16, and SEC filings on December 15 and 16, showed nothing fo",
-          "publisher": "Yahoo",
-          "published_at": "2026-12-17 22:19"
-        },
-        {
-          "title": "Semiconductor Stocks Could Keep ‘Bouncing,’ But 2028 Visibility Limited, Says Wells Fargo — NVDA, INTC, SNDK Targets Cut",
-          "summary": "Micron lacks a clear catalyst path, with peak-cycle concerns likely to keep the stock range-bound, according to the Wells Fargo note cited by TheFly.",
-          "publisher": "Yahoo",
-          "published_at": "2026-12-17 21:32"
-        }
-      ],
-      "sec_filings_6m": [
-        {
-          "form_type": "",
-          "form_label": "기타 SEC 공시",
-          "importance": "noise",
-          "importance_score": 0,
-          "description": "",
-          "filed_at": "2026-12-14 19:59:12",
-          "source": "SEC/FMP",
-          "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026079052/xslF345X06/wk-form4_1797296350.xml",
-          "fallback_reason": "importance_filter_empty"
-        },
-        {
-          "form_type": "",
-          "form_label": "기타 SEC 공시",
-          "importance": "noise",
-          "importance_score": 0,
-          "description": "",
-          "filed_at": "2026-12-14 19:57:25",
-          "source": "SEC/FMP",
-          "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026079051/xslF345X06/wk-form4_1797296242.xml",
-          "fallback_reason": "importance_filter_empty"
-        },
-        {
-          "form_type": "",
-          "form_label": "기타 SEC 공시",
-          "importance": "noise",
-          "importance_score": 0,
-          "description": "",
-          "filed_at": "2026-12-14 19:54:02",
-          "source": "SEC/FMP",
-          "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026079050/xslF345X06/wk-form4_1797296039.xml",
-          "fallback_reason": "importance_filter_empty"
-        }
-      ],
-      "sec_filings_filter": {
-        "status": "fallback_unfiltered",
-        "raw_count": 20,
-        "shown_count": 3,
-        "excluded_count": 20,
-        "hidden_count": 0,
-        "excluded_forms": {
-          "UNKNOWN": 20
-        },
-        "excluded_examples": [
-          {
-            "form_type": "UNKNOWN",
-            "description": "",
-            "reason": "unrecognized_form"
-          },
-          {
-            "form_type": "UNKNOWN",
-            "description": "",
-            "reason": "unrecognized_form"
-          },
-          {
-            "form_type": "UNKNOWN",
-            "description": "",
-            "reason": "unrecognized_form"
-          }
-        ]
-      },
-      "screening_score": 100,
-      "screening_details": {
-        "market_cap": 257052246016,
-        "cap_score": 20,
-        "revenue_growth_pct": 53.1,
-        "growth_score": 25,
-        "operating_margin_pct": 32.944,
-        "margin_score": 15,
-        "price_position_52w": 0.15251107828655838,
-        "price_score": 20,
-        "debt_to_equity": 27.99,
-        "debt_score": 20
-      }
-    },
-    "LRCX": {
-      "symbol": "LRCX",
-      "name": "Lam Research Corporation",
-      "display_name": "Lam Research Corporation",
-      "data_limited": false,
-      "price": 199.79,
-      "high_24h": 200.23,
-      "low_24h": 194.24,
-      "high_1m": 221.61,
-      "low_1m": 171.21,
-      "fiftyTwoWeekHigh": 438.5,
-      "fiftyTwoWeekLow": 162.0,
-      "dividendYield": 71.0,
-      "dividendRate": 1.32,
-      "exDividendDate": "1796169600",
-      "charts": {
-        "24h": "charts/LRCX_24h.png",
-        "1m": "charts/LRCX_1m.png",
-        "1y": "charts/LRCX_1y.png"
-      },
-      "news": [
-        {
-          "title": "Coherent Soars 11%, Lumentum Up 11% as Chip Rally Extends on Easing China Trade Fears",
-          "summary": "Key TakeawaysCoherent shares rose 11% today as a chip rally ran into a second day on easing China trade worries, and Lumentum, Applied Optoelectronics, Seagate and Lam Research rose with it. BofA’s numbers put about 85% of Coherent’s new revenue through fiscal 2029 in products at 800G and above.",
-          "publisher": "Yahoo",
-          "published_at": "2026-12-18 06:18"
-        },
-        {
-          "title": "Wells Fargo Slashes Chip Stock Targets. Wall Street Is Looking Beyond the AI Boom.",
-          "summary": "Semiconductor companies aren’t getting credit for earnings that are viewed as temporary.",
-          "publisher": "Yahoo",
-          "published_at": "2026-12-18 05:57"
-        },
-        {
-          "title": "Applied Materials Soars 6%, Lam Research Up 7% as Chip Rally Extends on Easing China Trade Fears",
-          "summary": "Key TakeawaysApplied Materials shares rose 6% today, a second straight gain, as chip stocks climbed on signs that US-China tensions over chip trade are easing. Lam Research and Seagate rose in the same rally.",
-          "publisher": "Yahoo",
-          "published_at": "2026-12-18 04:16"
-        },
-        {
-          "title": "Broadcom Soars 7% in Chip Rally as Musk Calls SpaceX Chip Report “Not true”",
-          "summary": "Key TakeawaysBroadcom shares rose 7% as a chip rally carried into a second day, with Seagate and Lam Research up too. Elon Musk called a Reuters report that SpaceX is building an AI chip with Broadcom “not true.",
-          "publisher": "Yahoo",
-          "published_at": "2026-12-18 04:05"
-        },
-        {
-          "title": "Lam Research Stocks Climb 5.48% as Texas Mega-Fabs Lift Equipment Outlook",
-          "summary": "TSMC says it has already ordered custom tools for its new Texas site, while Samsung plans three more Taylor fabs.",
-          "publisher": "Yahoo",
-          "published_at": "2026-12-18 03:59"
-        }
-      ],
-      "sec_filings_6m": [
-        {
-          "form_type": "",
-          "form_label": "기타 SEC 공시",
-          "importance": "noise",
-          "importance_score": 0,
-          "description": "",
-          "filed_at": "2026-11-23 16:33:38",
-          "source": "SEC/FMP",
-          "url": "https://www.sec.gov/Archives/edgar/data/707549/000211360126000006/xslF345X06/wk-form4_1795469616.xml",
-          "fallback_reason": "importance_filter_empty"
-        },
-        {
-          "form_type": "",
-          "form_label": "기타 SEC 공시",
-          "importance": "noise",
-          "importance_score": 0,
-          "description": "",
-          "filed_at": "2026-11-12 10:59:42",
-          "source": "SEC/FMP",
-          "url": "https://www.sec.gov/Archives/edgar/data/707549/000140569326000015/xslF345X06/wk-form4_1794499178.xml",
-          "fallback_reason": "importance_filter_empty"
-        },
-        {
-          "form_type": "",
-          "form_label": "기타 SEC 공시",
-          "importance": "noise",
-          "importance_score": 0,
-          "description": "",
-          "filed_at": "2026-11-09 14:19:19",
-          "source": "SEC/FMP",
-          "url": "https://www.sec.gov/Archives/edgar/data/707549/000149421126000003/xslF345X06/wk-form4_1794251957.xml",
-          "fallback_reason": "importance_filter_empty"
-        }
-      ],
-      "sec_filings_filter": {
-        "status": "fallback_unfiltered",
-        "raw_count": 20,
-        "shown_count": 3,
-        "excluded_count": 20,
-        "hidden_count": 0,
-        "excluded_forms": {
-          "UNKNOWN": 20
-        },
-        "excluded_examples": [
-          {
-            "form_type": "UNKNOWN",
-            "description": "",
-            "reason": "unrecognized_form"
-          },
-          {
-            "form_type": "UNKNOWN",
-            "description": "",
-            "reason": "unrecognized_form"
-          },
-          {
-            "form_type": "UNKNOWN",
-            "description": "",
-            "reason": "unrecognized_form"
-          }
-        ]
-      },
-      "screening_score": 100,
-      "screening_details": {
-        "market_cap": 249396969472,
-        "cap_score": 20,
-        "revenue_growth_pct": 54.400000000000006,
-        "growth_score": 25,
-        "operating_margin_pct": 36.951,
-        "margin_score": 15,
-        "price_position_52w": 0.13616636528028936,
-        "price_score": 20,
-        "debt_to_equity": 26.857,
-        "debt_score": 20
+        "margin_score": 20,
+        "revenue_growth_pct": 103.2,
+        "earnings_growth_pct": 107.69999999999999,
+        "growth_score": 20,
+        "free_cashflow": 77337624576,
+        "cash_score": 15,
+        "price_position_52w": 0.18358375959079282,
+        "valuation_score": 10
       }
     },
     "AVGO": {
@@ -946,14 +731,14 @@
       "name": "Broadcom Inc.",
       "display_name": "Broadcom Inc.",
       "data_limited": false,
-      "price": 389.05,
-      "high_24h": 389.64,
-      "low_24h": 368.0,
-      "high_1m": 369.26,
+      "price": 391.36,
+      "high_24h": 395.0,
+      "low_24h": 381.96,
+      "high_1m": 395.0,
       "low_1m": 278.0,
       "fiftyTwoWeekHigh": 495.0,
       "fiftyTwoWeekLow": 278.0,
-      "dividendYield": 80.0,
+      "dividendYield": 74.0,
       "dividendRate": 2.88,
       "exDividendDate": "1797811200",
       "charts": {
@@ -963,34 +748,34 @@
       },
       "news": [
         {
-          "title": "Stock Market Today, Dec. 17: SpaceX Rises as CEO Elon Musk Denies AI Chip Report",
-          "summary": "Today, Dec. 17, 2026, Musk's denial of an in-house AI chip with Broadcom and a broader AI rally lifted shares.",
+          "title": "Should You Sell Broadcom Stock After a 20% Rally Since Its Earnings Report?",
+          "summary": "The chip designer's guidance hasn't changed since Dec. 9, but its stock price has.",
           "publisher": "Yahoo",
-          "published_at": "2026-12-18 07:30"
+          "published_at": "2026-12-19 08:37"
         },
         {
-          "title": "Stock Market Today, Dec. 17: Nvidia Jumps on Renewed AI-Chip Demand Ahead of Micron Earnings",
-          "summary": "Today, Dec. 17, 2026, Nvidia's rally gathered steam as traders bet on sustained AI-chip buying amid reports of an Anthropic deal.",
+          "title": "This TSX stock may have 75% upside despite a recent rocky run, analyst says",
+          "summary": "The Week in Stocks: What's in store for AI stocks and gold in 2027, which companies could be Bill C-39 winners and more",
           "publisher": "Yahoo",
-          "published_at": "2026-12-18 07:06"
+          "published_at": "2026-12-19 07:37"
         },
         {
-          "title": "Dow Jones Futures: Nasdaq, Nvidia Fly, Palantir Leads New Buys; Micron Falls Late Despite Strong Earnings",
-          "summary": "Nvidia led a huge Nasdaq rally Thursday, with Palantir leading new buys. Micron earnings beat views, but shares fell late.",
+          "title": "Stock Market Today, Dec. 18: Broadcom Stock Shrugs Off Elon Musk's SpaceX Denial and Micron's Earnings Sell-Off",
+          "summary": "Broadcom shares recovered from early selling pressure as strong AI chip demand and an ambitious $125 billion revenue outlook helped investors look past fresh concerns about the semiconductor industry.",
           "publisher": "Yahoo",
-          "published_at": "2026-12-18 06:53"
+          "published_at": "2026-12-19 07:23"
         },
         {
-          "title": "Joel Greenblatt Wrote ‘The Little Book That Beats the Market.’ His Firm Runs an S&P 500 ETF That Has Averaged About 13% a Year Since 2020",
-          "summary": "A famous value investor quietly reweights every stock in the S&P 500, and the fund has stayed nearly step for step with the cheapest index tracker around. Before you switch, check what the extra fee, thin trading, and a tiny edge could cost you.",
+          "title": "Anthropic market cap tops $2 trillion as stock soars to record high",
+          "summary": "Anthropic finished the week with plenty to celebrate: The stock hit a record high, its six-day winning streak remains intact, and shares are poised to join a major index.",
           "publisher": "Yahoo",
-          "published_at": "2026-12-18 06:33"
+          "published_at": "2026-12-19 07:10"
         },
         {
-          "title": "If You Buy Broadcom (AVGO) Stock Below $400 Per Share, Could It Make You a Millionaire?",
-          "summary": "There's a lot to like here, including a lower valuation, a growing dividend, and surging revenue.",
+          "title": "Nvidia’s Pricing Power Is “Shrinking Before Our Eyes,” Investors Expect. AMD and Broadcom Get the Opening",
+          "summary": "Key TakeawaysNvidia expects its gross margin to fall to 71% to 72% in the quarter ending in January, down from 74. 8% in its latest quarter.",
           "publisher": "Yahoo",
-          "published_at": "2026-12-18 06:20"
+          "published_at": "2026-12-19 06:50"
         }
       ],
       "sec_filings_6m": [
@@ -1055,18 +840,21 @@
           }
         ]
       },
-      "screening_score": 96,
+      "screening_score": 100,
       "screening_details": {
-        "market_cap": 1857180663808,
-        "cap_score": 20,
-        "revenue_growth_pct": 96.7,
-        "growth_score": 25,
+        "market_cap": 1870773878784,
+        "cap_score": 15,
+        "roe_pct": 46.925,
+        "roe_score": 20,
         "operating_margin_pct": 51.745,
-        "margin_score": 15,
-        "price_position_52w": 0.5117511520737328,
-        "price_score": 16,
-        "debt_to_equity": 50.87,
-        "debt_score": 20
+        "margin_score": 20,
+        "revenue_growth_pct": 96.7,
+        "earnings_growth_pct": 84.5,
+        "growth_score": 20,
+        "free_cashflow": 33230999552,
+        "cash_score": 15,
+        "price_position_52w": 0.5209677419354839,
+        "valuation_score": 10
       }
     },
     "TSM": {
@@ -1074,14 +862,14 @@
       "name": "Taiwan Semiconductor Manufacturing Company Limited",
       "display_name": "Taiwan Semiconductor Manufacturing Company Limited",
       "data_limited": false,
-      "price": 357.11,
-      "high_24h": 357.82,
-      "low_24h": 343.6,
+      "price": 354.87,
+      "high_24h": 357.8,
+      "low_24h": 348.32,
       "high_1m": 385.7,
       "low_1m": 317.3,
       "fiftyTwoWeekHigh": 487.47,
-      "fiftyTwoWeekLow": 281.75,
-      "dividendYield": 121.0,
+      "fiftyTwoWeekLow": 286.38,
+      "dividendYield": 113.0,
       "dividendRate": 4.03,
       "exDividendDate": "1804723200",
       "charts": {
@@ -1091,34 +879,34 @@
       },
       "news": [
         {
-          "title": "TSMC Announces Plan to Build and Operate an Advanced Semiconductor Fab in Texas",
-          "summary": "",
-          "publisher": "Fintel",
-          "published_at": "2026-12-17 20:59"
-        },
-        {
-          "title": "SpaceX Is Reportedly Building an AI Chip With Broadcom. Elon Musk Says That's 'Not True.' Is Broadcom Stock a Buy?",
-          "summary": "Reuters reported a SpaceX chip deal, and Musk quickly denied it.",
+          "title": "What Stands Out in TSMC’s (TSM) 63.5% Sales Jump",
+          "summary": "We just published a list of the Hedge Funds’ 10 Favorite Stocks Right Now and Taiwan Semiconductor Manufacturing Company Limited (NYSE:TSM) ranked 6th on this list. Chris Hohn’s TCI Fund Management generated $18.9 billion in profits for investors in 2025, according to Institutional Investor, and The Wall Street Journal reported that made it the most […]",
           "publisher": "Yahoo",
-          "published_at": "2026-12-17 19:29"
+          "published_at": "2026-12-19 07:37"
         },
         {
-          "title": "The Chip-Equipment Monopoly That Could Become Europe’s First $1 Trillion Company",
-          "summary": "The Dutch company is Europe’s most valuable and occupies a unique position in the global chip-making ecosystem.",
+          "title": "Anthropic market cap tops $2 trillion as stock soars to record high",
+          "summary": "Anthropic finished the week with plenty to celebrate: The stock hit a record high, its six-day winning streak remains intact, and shares are poised to join a major index.",
           "publisher": "Yahoo",
-          "published_at": "2026-12-17 19:15"
+          "published_at": "2026-12-19 07:10"
         },
         {
-          "title": "Taiwan Semiconductor, Morgan Stanley, Viking And More On CNBC’s ‘Final Trades’",
-          "summary": "CNBC traders picked TSMC, Morgan Stanley, iShares U.S. Industrials ETF and Viking Holdings; all four rose Wednesday, led by TSMC’s 5% gain.",
-          "publisher": "Benzinga",
-          "published_at": "2026-12-17 18:08"
-        },
-        {
-          "title": "Anthropic PBC (ANT) Raises $26 Billion In Post IPO Private Placement",
-          "summary": "Anthropic PBC (NasdaqGS:ANT) arranged an approximately US$26b private placement with a group of leading chipmakers after its Nasdaq IPO. Participants in the funding include AMD, Broadcom, Micron, Microsoft, NVIDIA and TSMC, tying Anthropic more closely to core semiconductor suppliers. Rivian plans to integrate Anthropic's Claude AI platform, pointing to broader commercial uses alongside the new chipmaker partnerships. The US$26b post IPO private placement and new Claude integration plans...",
+          "title": "Nvidia’s Pricing Power Is “Shrinking Before Our Eyes,” Investors Expect. AMD and Broadcom Get the Opening",
+          "summary": "Key TakeawaysNvidia expects its gross margin to fall to 71% to 72% in the quarter ending in January, down from 74. 8% in its latest quarter.",
           "publisher": "Yahoo",
-          "published_at": "2026-12-17 17:10"
+          "published_at": "2026-12-19 06:50"
+        },
+        {
+          "title": "Taiwan Semiconductor Manufacturing (TSM) Plans $23 Billion Texas Chip Campus With State Grants",
+          "summary": "Taiwan Semiconductor Manufacturing (NYSE:TSM) plans to build a new US$23b semiconductor fabrication campus in Texas. The multibillion dollar project will receive major grant support from the State of Texas, according to the announcement. The campus is expected to create thousands of jobs and focus on next generation chip technology and sustainability features. The Texas semiconductor campus plan sits against wider themes in TSMC's footprint that recent research has surfaced. Find out what...",
+          "publisher": "Yahoo",
+          "published_at": "2026-12-19 06:10"
+        },
+        {
+          "title": "Top Research Reports for TSMC, Berkshire Hathaway & AstraZeneca",
+          "summary": "Today's Research Daily features new research reports on 16 major stocks, including Taiwan Semiconductor Manufacturing Company Limited (TSM), Berkshire Hathaway Inc. (BRK.B) and AstraZeneca PLC (AZN) as well as two micro-cap stocks, CSB Bancorp, Inc. (CSBB) and Vaso Corporation (VASO).",
+          "publisher": "Yahoo",
+          "published_at": "2026-12-19 05:15"
         }
       ],
       "sec_filings_6m": [
@@ -1183,18 +971,21 @@
           }
         ]
       },
-      "screening_score": 96,
+      "screening_score": 100,
       "screening_details": {
-        "market_cap": 1851933982720,
-        "cap_score": 20,
-        "revenue_growth_pct": 50.9,
-        "growth_score": 25,
+        "market_cap": 1841509040128,
+        "cap_score": 15,
+        "roe_pct": 41.86,
+        "roe_score": 20,
         "operating_margin_pct": 57.961,
-        "margin_score": 15,
-        "price_position_52w": 0.36612871864670415,
-        "price_score": 16,
-        "debt_to_equity": 15.188,
-        "debt_score": 20
+        "margin_score": 20,
+        "revenue_growth_pct": 50.9,
+        "earnings_growth_pct": 68.7,
+        "growth_score": 20,
+        "free_cashflow": 1042594725888,
+        "cash_score": 15,
+        "price_position_52w": 0.34153861455069867,
+        "valuation_score": 10
       }
     }
   },
@@ -1203,113 +994,128 @@
       "symbol": "NVDA",
       "name": "NVIDIA Corporation",
       "score": 100,
-      "dividend_yield_pct": 81.0,
+      "dividend_yield_pct": 73.0,
       "details": {
-        "market_cap": 3306480205824,
-        "cap_score": 20,
-        "revenue_growth_pct": 103.2,
-        "growth_score": 25,
+        "market_cap": 3389279961088,
+        "cap_score": 15,
+        "roe_pct": 117.364,
+        "roe_score": 20,
         "operating_margin_pct": 66.082,
-        "margin_score": 15,
-        "price_position_52w": 0.1560102301790282,
-        "price_score": 20,
-        "debt_to_equity": 14.517,
-        "debt_score": 20
-      }
-    },
-    {
-      "symbol": "AMAT",
-      "name": "Applied Materials, Inc.",
-      "score": 100,
-      "dividend_yield_pct": 70.0,
-      "details": {
-        "market_cap": 257052246016,
-        "cap_score": 20,
-        "revenue_growth_pct": 53.1,
-        "growth_score": 25,
-        "operating_margin_pct": 32.944,
-        "margin_score": 15,
-        "price_position_52w": 0.15251107828655838,
-        "price_score": 20,
-        "debt_to_equity": 27.99,
-        "debt_score": 20
-      }
-    },
-    {
-      "symbol": "LRCX",
-      "name": "Lam Research Corporation",
-      "score": 100,
-      "dividend_yield_pct": 71.0,
-      "details": {
-        "market_cap": 249396969472,
-        "cap_score": 20,
-        "revenue_growth_pct": 54.400000000000006,
-        "growth_score": 25,
-        "operating_margin_pct": 36.951,
-        "margin_score": 15,
-        "price_position_52w": 0.13616636528028936,
-        "price_score": 20,
-        "debt_to_equity": 26.857,
-        "debt_score": 20
+        "margin_score": 20,
+        "revenue_growth_pct": 103.2,
+        "earnings_growth_pct": 107.69999999999999,
+        "growth_score": 20,
+        "free_cashflow": 77337624576,
+        "cash_score": 15,
+        "price_position_52w": 0.18358375959079282,
+        "valuation_score": 10
       }
     },
     {
       "symbol": "AVGO",
       "name": "Broadcom Inc.",
-      "score": 96,
-      "dividend_yield_pct": 80.0,
+      "score": 100,
+      "dividend_yield_pct": 74.0,
       "details": {
-        "market_cap": 1857180663808,
-        "cap_score": 20,
-        "revenue_growth_pct": 96.7,
-        "growth_score": 25,
+        "market_cap": 1870773878784,
+        "cap_score": 15,
+        "roe_pct": 46.925,
+        "roe_score": 20,
         "operating_margin_pct": 51.745,
-        "margin_score": 15,
-        "price_position_52w": 0.5117511520737328,
-        "price_score": 16,
-        "debt_to_equity": 50.87,
-        "debt_score": 20
+        "margin_score": 20,
+        "revenue_growth_pct": 96.7,
+        "earnings_growth_pct": 84.5,
+        "growth_score": 20,
+        "free_cashflow": 33230999552,
+        "cash_score": 15,
+        "price_position_52w": 0.5209677419354839,
+        "valuation_score": 10
+      }
+    },
+    {
+      "symbol": "ASML",
+      "name": "ASML Holding N.V.",
+      "score": 100,
+      "dividend_yield_pct": 67.0,
+      "details": {
+        "market_cap": 552854749184,
+        "cap_score": 15,
+        "roe_pct": 65.636003,
+        "roe_score": 20,
+        "operating_margin_pct": 38.551998,
+        "margin_score": 20,
+        "revenue_growth_pct": 55.2,
+        "earnings_growth_pct": 135.9,
+        "growth_score": 20,
+        "free_cashflow": 10374124544,
+        "cash_score": 15,
+        "price_position_52w": 0.40930645498224366,
+        "valuation_score": 10
       }
     },
     {
       "symbol": "TSM",
       "name": "Taiwan Semiconductor Manufacturing Company Limited",
-      "score": 96,
-      "dividend_yield_pct": 121.0,
+      "score": 100,
+      "dividend_yield_pct": 113.0,
       "details": {
-        "market_cap": 1851933982720,
-        "cap_score": 20,
-        "revenue_growth_pct": 50.9,
-        "growth_score": 25,
+        "market_cap": 1841509040128,
+        "cap_score": 15,
+        "roe_pct": 41.86,
+        "roe_score": 20,
         "operating_margin_pct": 57.961,
-        "margin_score": 15,
-        "price_position_52w": 0.36612871864670415,
-        "price_score": 16,
-        "debt_to_equity": 15.188,
-        "debt_score": 20
+        "margin_score": 20,
+        "revenue_growth_pct": 50.9,
+        "earnings_growth_pct": 68.7,
+        "growth_score": 20,
+        "free_cashflow": 1042594725888,
+        "cash_score": 15,
+        "price_position_52w": 0.34153861455069867,
+        "valuation_score": 10
+      }
+    },
+    {
+      "symbol": "MSFT",
+      "name": "Microsoft Corporation",
+      "score": 97,
+      "dividend_yield_pct": 89.0,
+      "details": {
+        "market_cap": 3357753737216,
+        "cap_score": 15,
+        "roe_pct": 34.221000000000004,
+        "roe_score": 20,
+        "operating_margin_pct": 47.104,
+        "margin_score": 20,
+        "revenue_growth_pct": 18.8,
+        "earnings_growth_pct": 32.300000000000004,
+        "growth_score": 20,
+        "free_cashflow": 2994125056,
+        "cash_score": 12,
+        "price_position_52w": 0.49035484639199806,
+        "valuation_score": 10
       }
     }
   ],
   "screening_meta": {
-    "mode": "theme",
-    "title": "모멘텀/테마 후보",
-    "seed_pool_size": 123,
+    "mode": "quality",
+    "title": "장기 퀄리티 후보",
+    "seed_pool_size": 61,
     "ai_selected_count": 20,
     "scored_count": 20,
     "top5": [
       "NVDA",
-      "AMAT",
-      "LRCX",
       "AVGO",
-      "TSM"
+      "ASML",
+      "TSM",
+      "MSFT"
     ],
     "max_screening_candidates": 20
   },
   "api_stats": {
-    "yfinance": 30,
-    "news": 10,
-    "fmp": 10,
-    "charts": 30,
+    "yfinance": 28,
+    "news": 8,
+    "fmp": 8,
+    "charts": 24,
     "limits": {
       "max_screening_candidates": 20,
       "news_per_ticker": 5,
